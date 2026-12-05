@@ -1,34 +1,11 @@
-# BranchOps Repo Agency Instructions
+# Personal AI MVP — contributor and agent instructions
 
-Primary agency: AI Platform / Product Software Engineering Agency.
+## Scope and safeguards
 
-This repository participates in the BranchOps Codex Agency Operating System.
+This is the experimental personal AI lane described in README, not the internal control plane. Preserve conversation, memory and document data isolation; do not introduce private data or secrets. Inspect existing branches and implementation before claiming a capability; do not create a successor repo, migrate data or archive this one without approval. Use `npm run check` and `npm test -- --run` for validation.
 
-## Operating Rule
-Every Codex task in this repo must route work through real departments, name the roles involved, perform review, and produce a handoff before the job is considered complete.
+## Execution and evidence
 
-## Required Final Response
-Every final Codex response must include:
-1. Objective
-2. Classification
-3. Primary Agency
-4. Departments / Roles Involved table
-5. Work Completed
-6. Files Changed
-7. Validation Performed
-8. Risks / Compliance Notes
-9. Source-of-Truth Updates Needed
-10. Executive Review Board Decision: APPROVE / REVISE / BLOCK / ESCALATE
-11. Handoff
-12. Next Executable Codex Prompt
+Inspect existing work, issues, PRs and repository instructions before changes. Use relevant expertise and authorized tools directly. Preserve applicable independent review, owner approvals and permission boundaries; hand off only for a material transfer. Use focused review branches, not direct default-branch edits. Do not auto-merge, deploy or make consequential changes without approval. Report actual files, commit/PR, validation performed, results, risks, blockers and release state. Never invent review, tests or completion; if local execution is unavailable, disclose that and use available CI.
 
-## Review Gate
-No task is complete unless the Executive Review Board decision is included.
-
-## Source-of-Truth Gate
-Every task must state whether Airtable, Notion, GitHub, Cloudflare, Stripe, Mailchimp, or another system needs an update.
-
-## Department Routing
-Always name the specific departments and roles involved. Do not say only: the agency handled it.
-
-See docs/BRANCHOPS_REPO_OPERATING_PACK.md for the full department roster, templates, handoff rules, and prompt library.
+See [README.md](README.md) for repository boundaries and validation details.
